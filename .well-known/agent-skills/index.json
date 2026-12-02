@@ -7,7 +7,7 @@
       "type": "discovery",
       "description": "Concise summary of Daniil Makeev's positioning, proof points, and strongest production AI case studies.",
       "url": "https://wyddy.tech/.well-known/agent-skills/portfolio-summary/SKILL.md",
-      "sha256": "c36896f91ede4f543c2ed836748d9d0a7d2f66463023f12419e77ee69e15ac24"
+      "sha256": "f911f2c571c18a2397e860a64b045c52faa1174a06a41cec27f7d8d40ffed6aa"
     },
     {
       "name": "contact-options",
@@ -21,7 +21,7 @@
       "type": "reference",
       "description": "Maps each featured project to its outcomes, constraints, and the main technologies used.",
       "url": "https://wyddy.tech/.well-known/agent-skills/project-map/SKILL.md",
-      "sha256": "1dee03627becd4e34c5fb3677ac315203bc28b08f53403312a495c0607e824de"
+      "sha256": "e7dcdbcc3a6f7a693eec45a510114111ea706c00731720fddde8228b8481dbe2"
     }
   ]
 }
